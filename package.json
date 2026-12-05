@@ -1,0 +1,14 @@
+{
+  "name": "webmorph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An adaptive web interface that changes according to user intent",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -k -n server,client \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}
