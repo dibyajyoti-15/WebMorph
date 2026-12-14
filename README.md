@@ -80,7 +80,7 @@ Open **Settings > Restart demo data** and **Forget my preferences** first.
 npm test
 ```
 
-## Limitations (say these openly)
+## Limitations 
 
 - All business data is **synthetic**, with one planted incident. Reroute, retry and notify are simulations.
 - Intent detection is rule-based with simple learning, **not a language model**. It understands English
@@ -95,11 +95,3 @@ npm test
 - Add authentication and a real payments data source.
 - Run a user study comparing task completion time against a static dashboard.
 
-## Questions you may be asked
-
-- **How is this different from responsive design?** Responsive design reacts to screen size. WebMorph
-  also changes which components exist, their order, the navigation and the steps, based on the goal.
-- **Why generate the layout on the server?** One source of truth, easy to test, and new modes are
-  mostly catalog entries.
-- **How does it learn?** Each confirmation adds +1 to the words you used for that intent; a rejected
-  intent gets -1. Weights are limited to the range -4 to 4.
